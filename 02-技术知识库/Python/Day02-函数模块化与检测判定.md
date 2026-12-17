@@ -3,7 +3,7 @@ tags: [Python, 技术知识点]
 ---
 # 函数模块化与检测判定
 
-[[Day02-函数与模块化-详细版]] · [[Day02-面试题]] · [[学习首页]]
+[[Day02-函数与模块化]] · [[Day02-面试题]] · [[学习首页]]
 
 ## 1. 控制流（20分钟）
 if/elif/else通过缩进定义代码块；for遍历可迭代对象，不等于C++下标循环。enumerate返回索引和值；zip默认截断到最短序列，Python3.10+可用strict=True检测长度不一致。while用于条件驱动循环；Agent应设置最大步数防止无限调用。
@@ -24,3 +24,7 @@ https://docs.python.org/3/tutorial/controlflow.html
 https://docs.python.org/3/tutorial/modules.html
 
 https://docs.python.org/3/library/decimal.html
+
+
+## 基础学习顺序
+先阅读 [[Day02-函数与模块化]] 的基础精讲并运行最小示例，再结合本页复习工程原理；最后完成 [[Day02-面试题]]。
