@@ -3,7 +3,7 @@ tags: [Python, 技术知识点]
 ---
 # Python对象引用与AI消息结构
 
-[[Day01-Python基础-详细版]] · [[Day01-面试题]] · [[学习首页]]
+[[Day01-Python基础]] · [[Day01-面试题]] · [[学习首页]]
 
 ## 1. 环境与执行机制（15分钟）
 Python 源码通常由 CPython 编译成字节码，再由解释器执行；动态类型指对象具有类型而变量名绑定对象，不意味着没有类型。C++ 通常在编译期检查静态类型。虚拟环境隔离项目依赖，不是虚拟机。
@@ -45,3 +45,7 @@ https://docs.python.org/3/tutorial/datastructures.html
 https://docs.python.org/3/library/copy.html
 
 https://docs.python.org/3/library/venv.html
+
+
+## 基础学习顺序
+先阅读 [[Day01-Python基础]] 的基础精讲并运行最小示例，再结合本页复习工程原理；最后完成 [[Day01-面试题]]。
