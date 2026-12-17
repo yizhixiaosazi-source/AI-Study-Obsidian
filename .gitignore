@@ -1,0 +1,24 @@
+# Obsidian ????
+.obsidian/
+.trash/
+
+# Python ??
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ???????
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ????
+*.tmp
+*.log
+
+# ????
+Thumbs.db
+.DS_Store
