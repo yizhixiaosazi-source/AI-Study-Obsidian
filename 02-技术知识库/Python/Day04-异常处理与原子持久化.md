@@ -3,7 +3,7 @@ tags: [Python, 技术知识点]
 ---
 # 异常处理与原子持久化
 
-[[Day04-异常处理与JSON持久化-详细版]] · [[Day04-面试题]] · [[学习首页]]
+[[Day04-异常处理与JSON持久化]] · [[Day04-面试题]] · [[学习首页]]
 
 ## 1. 异常处理（25分钟）
 try包裹可能失败的操作，except捕获特定异常，else仅在try无异常时执行，finally用于清理。raise主动抛出；raise ... from exc保留原因。不要用裸except吞掉错误。C++异常与Python异常均可传播；Qt常用返回值和errorString报告I/O失败。
